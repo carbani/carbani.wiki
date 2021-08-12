@@ -1,7 +1,4 @@
-## Install
-Calamares config
-
-
+#### Calamares config
 - netinstall
   - Download packages
     - Common packages
