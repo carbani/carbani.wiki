@@ -1,13 +1,13 @@
 #### Calamares config
-- netinstall
-  - Download packages
+
+- Download packages
     - Common packages
     - Development
     - Fonts
     - Bluetooth
     - Audio
     - Graphic editor
-  - Download de / wm
+- Download de / wm
     - Plasma
     - XFCE4
     - Gnome
@@ -26,6 +26,5 @@
 
 
 #### Pre-config files
-- /usr/lib/NetworkManager/conf.d/20-connectivity.conf
 - /etc/systemd/logind.conf
 - /etc/xdg/reflector/reflector.conf
